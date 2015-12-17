@@ -22,6 +22,11 @@ It explains how the TDD cycle needs to be pretty fast. It also implies that in o
 
 This is a recurring idea/strategy in the book, to always break things down to smaller, manageable pieces.
 
+> - Fake It - Return a constant and gradually replace constants with variables until you have the real code
+- Use Obvious Implementation - Type in the real implementation. (p. 13)
+
+To _fake it_, break up constants to its components, replace components with variables. See the test case what components make up your constants.
+
 > The translation of a feeling (for example, disgust at side effects) into a test (for example, multiply the same Dollar twice) is a common theme in TDD. (p. 14)
 
 To redesign the interface of the class, just rewrote the existing test with new interface in mind, which started a new TDD cycle, got it green again and removed duplication.
