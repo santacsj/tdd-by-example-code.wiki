@@ -16,4 +16,4 @@ AFAIU this is to refactor the code to/towards a level where expressing new ideas
 
 > If the clean, simple solution is obvious but it will take you a minute, then make a note of it and get back to the main problem, which is getting the bar green in seconds. (p. 11)
 
-It explains how the TDD cycle needs to be pretty fast. It also implies that in order to achieve this, you really need to break your TODOs down to small steps, choose the order of implementation so that the one supports the implementation of the other and remove duplication ruthlessly to always have that single point where you need to make your change.
+It explains how the TDD cycle needs to be pretty fast. It also implies that in order to achieve this, you really need to break your TODOs down to small steps, choose the order of implementation so that the one supports the implementation of the other and remove duplication ruthlessly to always have a single point to change.
