@@ -11,3 +11,9 @@ The emphasis is on the "all" part. You need to run all tests to see your tests f
 > The problem is the dependency between the code and the tests -- you can't change one without changing the other. Our goal is to be able to write another test that "makes sense" to us, without having to change the code, something that is not possible with the current implementation. (Dependency and Duplication, p. 8)
 
 AFAIU this is to refactor the code to/towards a level where expressing new ideas with it requires no change at all.
+
+### Chapter 2
+
+> If the clean, simple solution is obvious but it will take you a minute, then make a note of it and get back to the main problem, which is getting the bar green in seconds. (p. 11)
+
+It explains how the TDD cycle needs to be pretty fast. It also implies that in order to achieve this, you really need to break your TODOs down to small steps, choose the order of implementation so that the one supports the implementation of the other and remove duplication ruthlessly to always have that single point where you need to make your change.
