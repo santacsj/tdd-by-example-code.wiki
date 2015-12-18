@@ -30,3 +30,9 @@ To _fake it_, break up constants to its components, replace components with vari
 > The translation of a feeling (for example, disgust at side effects) into a test (for example, multiply the same Dollar twice) is a common theme in TDD. (p. 14)
 
 To redesign the interface of the class, just rewrote the existing test with new interface in mind, which started a new TDD cycle, got it green again and removed duplication.
+
+### Chapter 3
+
+> Another implication is that Value Objects should implements `equals()`, because one $5 is pretty much as good as another. (p. 15)
+
+Realised that the code being implemented can be expressed with a design pattern. The pattern implied an operation. It was first added to the list, then implemented. It is chosen to be implemented because it is the next in-between step to implement another todo: make amount private. Equals caused `hashCode()` - because of the Java Object equals contract - to be added to the list as well.
