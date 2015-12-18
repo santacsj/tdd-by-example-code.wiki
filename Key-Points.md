@@ -36,3 +36,7 @@ To redesign the interface of the class, just rewrote the existing test with new 
 > Another implication is that Value Objects should implements `equals()`, because one $5 is pretty much as good as another. (p. 15)
 
 Realised that the code being implemented can be expressed with a design pattern. The pattern implied an operation. It was first added to the list, then implemented. It is chosen to be implemented because it is the next in-between step to implement another todo: make amount private. Equals caused `hashCode()` - because of the Java Object equals contract - to be added to the list as well.
+
+> By analogy, when we triangulate, we only generalise code when we have two examples or more. We briefly ignore the duplication between test and model code. When the second example demands a more general solution, then and only then do we generalise. (p. 16)
+
+Triangulation kind of means to use edge cases to trace the boundaries of the problem with the asserts. If you see how to eliminate the duplication between the test and code, just use Fake it.
