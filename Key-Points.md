@@ -27,7 +27,7 @@ This is a recurring idea/strategy in the book, to always break things down to sm
 
 To _fake it_, break up constants to its components, replace components with variables. See the test case what components make up your constants.
 
-Kent's flow of work is to use Obvious implementation, but when he gets a red bar he switches to Fake it as a defensive strategy (to slow down). He uses Triangulation (see Chapter 3) when we cannot see how to eliminate duplication between test and code.
+Kent's flow of work is to use Obvious implementation, but when he gets a red bar he switches to Fake it as a defensive strategy (to slow down). He uses Triangulation (see Chapter 3) when he cannot see how to eliminate duplication between test and code.
 
 > The translation of a feeling (for example, disgust at side effects) into a test (for example, multiply the same Dollar twice) is a common theme in TDD. (p. 14)
 
