@@ -47,4 +47,4 @@ Triangulation kind of means to use edge cases to trace the boundaries of the pro
 
 > Now that we have defined equality, we can use it to make our tests more "speaking." (p. 19)
 
-Use result of a refactor or newly implemented functionality to rewrite tests to improve test readability, design and clarity. Also, see Dependency and Duplication, p. 8.
+Use result of a refactor or newly implemented functionality to rewrite tests to improve test readability, design and clarity. Also, see _Dependency and Duplication, p. 8_.
