@@ -42,3 +42,9 @@ Realised that the code being implemented can be expressed with a design pattern.
 > By analogy, when we triangulate, we only generalise code when we have two examples or more. We briefly ignore the duplication between test and model code. When the second example demands a more general solution, then and only then do we generalise. (p. 16)
 
 Triangulation kind of means to use edge cases to trace the boundaries of the problem with the asserts. If you see how to eliminate the duplication between the test and code, just use Fake it.
+
+### Chapter 4
+
+> Now that we have defined equality, we can use it to make our tests more "speaking." (p. 19)
+
+Use result of a refactor or newly implemented functionality to rewrite tests to improve test readability, design and clarity. Also, see Dependency and Duplication, p. 8.
