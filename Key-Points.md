@@ -48,3 +48,7 @@ Triangulation kind of means to use edge cases to trace the boundaries of the pro
 > Now that we have defined equality, we can use it to make our tests more "speaking." (p. 19)
 
 Use result of a refactor or newly implemented functionality to rewrite tests to improve test readability, design and clarity. Also, see _Dependency and Duplication, p. 8_.
+
+> If the test for equality fails [..], then the test for multiplication could also fail [..]. This is a risk that we actively manage in TDD. (p. 20)
+
+"Actively" means tests are written for all behaviour which takes care of the risk. If it doesn't, we'll know what tests been left out (shown by the failing tests) and we simply write them then.
