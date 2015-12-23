@@ -47,7 +47,7 @@ Triangulation kind of means to use edge cases to trace the boundaries of the pro
 
 > Now that we have defined equality, we can use it to make our tests more "speaking." (p. 19)
 
-Use result of a refactor or newly implemented functionality to rewrite tests to improve test readability, design and clarity. Also, see _Dependency and Duplication, p. 8_.
+Use result of a refactor or newly implemented functionality to rewrite tests to improve test readability, design and clarity. See _Dependency and Duplication, p. 8_.
 
 > If the test for equality fails [..], then the test for multiplication could also fail [..]. This is a risk that we actively manage in TDD. (p. 20)
 
@@ -57,7 +57,7 @@ Use result of a refactor or newly implemented functionality to rewrite tests to 
 
 > How are we going to approach the first test [..] on that list? It seems to be a big leap. I'm not sure I can write a test that I can implement in one little step. (p. 23)
 
-Realised that there is still missing functionality before we can write the final test. Made a plan: once we have the functionality of CHF in place, then we'll be able to add USD to CHF (see Ch. 1, on how to come up with the tests we need, same here). Added an in-between step to the list to test drive CHF first.
+Realised that there is still missing functionality before we can write the final test. Made a plan: once we have the functionality of CHF in place, then we'll be able to add USD to CHF (_see p. 4 for the same idea_). Added an in-between step to the list to test drive CHF first.
 
 > What short step will get us to a green bar? Copying the `Dollar` code and replacing `Dollar` with `Franc`. (p. 23)
 
