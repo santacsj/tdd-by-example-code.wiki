@@ -52,3 +52,13 @@ Use result of a refactor or newly implemented functionality to rewrite tests to 
 > If the test for equality fails [..], then the test for multiplication could also fail [..]. This is a risk that we actively manage in TDD. (p. 20)
 
 "Actively" means tests are written for all behaviour which takes care of the risk. If it doesn't, we'll know what tests been left out (shown by the failing tests) and we simply write them then.
+
+### Chapter 5
+
+> How are we going to approach the first test [..] on that list? It seems to be a big leap. I'm not sure I can write a test that I can implement in one little step. (p. 23)
+
+Realised that there is still missing functionality before we can write the final test. Made a plan: once we have the functionality of CHF in place, then we'll be able to add USD to CHF. Added an in-between step to the list to test drive CHF first.
+
+> What short step will get us to a green bar? Copying the `Dollar` code and replacing `Dollar` with `Franc`. (p. 23)
+
+It's ok to duplicate even complete classes to get to green bar quick. The final step -- remove duplication -- is there to fix that anyway.
