@@ -61,4 +61,4 @@ Realised that there is still missing functionality before we can write the final
 
 > What short step will get us to a green bar? Copying the `Dollar` code and replacing `Dollar` with `Franc`. (p. 23)
 
-It's ok to duplicate even complete classes to get to green bar quick. The final step -- remove duplication -- is there to fix that anyway.
+It's ok to duplicate even complete classes to get to green bar quick. The final step is there to remove duplication.
