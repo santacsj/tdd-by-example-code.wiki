@@ -62,3 +62,23 @@ Realised that there is still missing functionality before we can write the final
 > What short step will get us to a green bar? Copying the `Dollar` code and replacing `Dollar` with `Franc`. (p. 23)
 
 It's ok to duplicate even complete classes to get to green bar quick. The final step is there to remove duplication.
+
+### Chapter 6
+
+> One possibility is to make one of our classes extend the other. I tried it, and it hardly saved any code at all. (p. 27)
+
+Before deciding which direction to take with the tests, it's ok to play around with the code to work out designs.
+
+During refactoring tests are run after almost every step. First to establish a baseline when no change has been made. After that, to maintain confidence the code still works.
+
+> First we notice that the tests for equality don't cover comparing `Franc`s to `Franc`s. (p. 29)
+
+When copying code over to get to green quickly. Copy the tests covering that piece of code over as well. When working with legacy code ...
+
+> Write the tests you wish you had. If you don't, you will eventually break something while refactoring. Then you'll get bad feelings about refactoring and stop doing it so much. (p. 29)
+
+Self explanatory. Good to remember tho.
+
+> What happens when we compare `Franc`s to `Dollar`s? (p. 31)
+
+This question comes from the fact that we just made `equals` common to `Franc` and `Dollar`. We need to know what happens in that case, also we need to have our expectation what should happen to be able to test for it.
