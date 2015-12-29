@@ -87,4 +87,4 @@ This question comes from the fact that we just made `equals` common to `Franc` a
 
 > The two subclasses of `Money` aren't doing enough work to justify their existence, so we would like to eliminate them. (p. 36)
 
-The aim is to remove duplication before new functionality is added. This observation is about the current state of the code, we're still in refactoring mode from the chapter 5.
+The aim is to remove duplication before new functionality is added. This observation is about the current state of the code, we're still in refactoring mode from chapter 5.
