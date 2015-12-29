@@ -82,3 +82,9 @@ Self explanatory. Good to remember tho.
 > What happens when we compare `Franc`s to `Dollar`s? (p. 31)
 
 This question comes from the fact that we just made `equals` common to `Franc` and `Dollar`. We need to know what happens in that case, also we need to have our expectation what should happen to be able to test for it.
+
+### Chapter 8
+
+> The two subclasses of `Money` aren't doing enough work to justify their existence, so we would like to eliminate them. (p. 36)
+
+The aim is to remove duplication before new functionality is added. This observation is about the current state of the code, we're still in refactoring mode from the chapter 5.
