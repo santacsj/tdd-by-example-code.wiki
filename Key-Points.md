@@ -102,3 +102,17 @@ A technique is described by Kent to do a change to one subclass in small steps a
 > The dogmatic answer is that we'll wait, not interrupting what we're doing. [..] I will entertain a brief interruption [..] and I will never interrupt an interruption (p. 41)
 
 To not interrupt what we're doing has one simple benefit, the small steps are not mixed up with small steps of another functionality, so we're not leaving something half done.
+
+### Chapter 10
+
+> Rather then apply minutes of suspect reasoning, we can just ask the computer by making the change and running the tests. (p. 46)
+
+Use what you have built - the tests - to run thought experiments instead of running them in your mind.
+
+> Code without tests? Can you do that? We could certainly have written a test for `toString()` before we coded it. (p. 47)
+
+No need for test when code is 'debug' code and we are about to see the result plus the bar is red. No new test when in red!
+
+> The conservative course is to back out that change that caused the red bar so we're back to green. Then we can change the test for `equals()`, fix the implementation, and retry the original change. (p. 47)
+
+This is what you do when have a red bar and need another test.
