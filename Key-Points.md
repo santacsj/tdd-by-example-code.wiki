@@ -95,7 +95,9 @@ The aim is to remove duplication before new functionality is added. This observa
 
 We are still in refactoring mode, trying to remove duplication meant by the `Money` subclasses. However to do that we need a new functionality in place. So we're doing that and we get back to 'Dollar/Franc duplication' after it's done.
 
-Noticed that the small steps Kent writes about is not really TDD, but rather how refactoring is described in Martin Fowler's book. To take small steps to always use the compiler as a safety net and to be always able to revert a step. A technique is described to do a change to one subclass in small steps and do the same to another in one big step when we know that's the right solution.
+Noticed that the small steps Kent writes about is not really TDD, but rather how refactoring is described in Martin Fowler's book. To take small steps to always use the compiler as a safety net and to be always able to revert a step.
+
+A technique is described by Kent to do a change to one subclass in small steps and do the same to another in one big step when we know that's the right solution.
 
 > The dogmatic answer is that we'll wait, not interrupting what we're doing. [..] I will entertain a brief interruption [..] and I will never interrupt an interruption (p. 41)
 
