@@ -88,3 +88,15 @@ This question comes from the fact that we just made `equals` common to `Franc` a
 > The two subclasses of `Money` aren't doing enough work to justify their existence, so we would like to eliminate them. (p. 36)
 
 The aim is to remove duplication before new functionality is added. This observation is about the current state of the code, we're still in refactoring mode from chapter 5.
+
+### Chapter 9
+
+> What is there on our to-do list that might help us to eliminate those pesky useless subclasses? [..] How do we test for currencies at the moment? (p. 39)
+
+We are still in refactoring mode, trying to remove duplication meant by the `Money` subclasses. However to do that we need a new functionality in place. So we're doing that and we get back to 'Dollar/Franc duplication' after it's done.
+
+Noticed that the small steps Kent writes about is not really TDD, but rather how refactoring is described in Martin Fowler's book. To take small steps to always use the compiler as a safety net and to be always able to revert a step. A technique is described to do a change to one subclass in small steps and do the same to another in one big step when we know that's the right solution.
+
+> The dogmatic answer is that we'll wait, not interrupting what we're doing. [..] I will entertain a brief interruption [..] and I will never interrupt an interruption (p. 41)
+
+To not interrupt what we're doing has one simple benefit, the small steps are not mixed up with small steps of another functionality, so we're not leaving something half done.
