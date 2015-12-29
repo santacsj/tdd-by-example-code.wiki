@@ -116,3 +116,9 @@ No need for test when code is 'debug' code and we are about to see the result pl
 > The conservative course is to back out that change that caused the red bar so we're back to green. Then we can change the test for `equals()`, fix the implementation, and retry the original change. (p. 47)
 
 This is what you do when have a red bar and need another test.
+
+### Chapter 11
+
+> Eliminated tests that made sense with the old code structure but were redundant with the new code structure (p. 53)
+
+Deleted tests which tested code/class that we're about the delete. Checked if the test still valid. If it were probably rewrote it with the new code facilities. Also removed duplicate checks in the light of the current implementation.
