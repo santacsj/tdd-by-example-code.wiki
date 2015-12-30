@@ -138,3 +138,17 @@ Reduced a problem to a simpler one. Instead of testing for addition _and_ multip
 While use 'obvious implementation' when the code infrastructure is there to support your test and implementation, switch to 'fake it' or even to 'triangulation' when you need to design.
 
 Simply rewrote the test we previously wrote for the simpler case now with the additional classes (or metaphors) to include currencies. A technique to flesh out new infrastructure is presented here to write the test in reverse order, starting form the assert. This makes it easier to figure out what collaborators you'll need to get to your result.
+
+### Chapter 13
+
+> This time, however, it's not obvious to me how to work backward. So, even though it feels a little speculative, we'll work forward. (p. 61)
+
+We do not have the functionality to replace the fake implementation with a real one, so the only option is to 'work forward': while in green with the fake, we go forward with implementation another test for the functionality we need to remove the fake. Once that's in place, we return to remove the fake.
+
+> I carefully chose parameters that would break the existing test. (p. 63)
+
+We have a fake implementation in place returning `Money.dollar(10)`, so to be able to check progress (== have a failing test) this new test will assert for something else then 10.
+
+To test for a subclass/implementation returned from a method, Kent first calls the method from a test and casts the result of that exact case when that subclass/implementation is excepted down to the concrete class. This is used as a first step force the creation of that class.
+
+To generalise logic - just as with Dollar/Franc - both implementations of the interface that can be returned from a method call is faked in to a method. Once all required implementation fakes are there, it can be refactored to use polymorphism.
