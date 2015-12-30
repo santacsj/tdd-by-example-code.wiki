@@ -152,3 +152,19 @@ We have a fake implementation in place returning `Money.dollar(10)`, so to be ab
 To test for a subclass/implementation returned from a method, Kent first calls the method from a test and casts the result of that exact case when that subclass/implementation is excepted down to the concrete class. This is used as a first step force the creation of that class.
 
 To generalise logic - just as with Dollar/Franc - both implementations of the interface that can be returned from a method call is faked in to a method. Once all required implementation fakes are there, it can be refactored to use polymorphism.
+
+### Chapter 14
+
+> Does `Array.equals()` check to see if the elements are equal? (p. 69)
+
+While refactoring - in green - quickly wrote a test to check if an assumption is correct. See 'Learning Test'.
+
+> I'm not going to write tests for these, because we are writing this code in the context of a refactoring. If we get to the payoff of the refactoring and all of the tests run, then we expect the code to have been exercised. If I were programming with someone who didn't see exactly where we were going with this, or if the logic became the least bit complex, I would begin writing separate tests. (p. 69)
+
+Self explanatory and to be remembered :).
+
+> Wait a minute! We got a red bar. [..] Because this was a surprise, let's write a test to communicate what we discovered (p. 70)
+
+While in red, wrote a test to make note of an edge case and made the implementation to get all failing tests to green. This is a violation of the rule to not write test while in red. It can be done, apparently :).
+
+What was done in this chapter was basically the reduce with conversion feature was implemented for the final/original feature. What needs to be noticed is that it was done in small steps: first just addition, then addition with identity conversion, then with conversion to a different currency. This also makes it possible to really be able to go to green quickly, with oneliners and to know the exact location where to do it.
