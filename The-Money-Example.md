@@ -168,3 +168,9 @@ Self explanatory and to be remembered :).
 While in red, wrote a test to make note of an edge case and made the implementation to get all failing tests to green. This is a violation of the rule to not write test while in red. It can be done, apparently :).
 
 What was done in this chapter was basically the reduce with conversion feature was implemented for the final/original feature. What needs to be noticed is that it was done in small steps: first just addition, then addition with identity conversion, then with conversion to a different currency. This also makes it possible to really be able to go to green quickly, with oneliners and to know the exact location where to do it.
+
+### Chapter 15
+
+> We have two paths forward. We can make it work quickly by writing a more specific test and then generalising, or we can trust our compiler not to let us make mistakes. (p. 73)
+
+The chapter shows both techniques. First the test is made specific by using `Money` directly instead of `Expression`, then code was changed to make the second argument possible to be referenced as an `Expression`. The first argument of the addition was simply changed to `Expression` and fixed the compiler errors.
