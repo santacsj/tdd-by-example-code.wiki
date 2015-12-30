@@ -122,3 +122,21 @@ This is what you do when have a red bar and need another test.
 > Eliminated tests that made sense with the old code structure but were redundant with the new code structure (p. 53)
 
 Deleted tests which tested code/class that we're about the delete. Checked if the test still valid. If it were probably rewrote it with the new code facilities. Also removed duplicate checks in the light of the current implementation.
+
+### Chapter 12
+
+> It's a new day, and our to-do list has become a bit cluttered, so we'll copy the pending items to a fresh list. (p. 55)
+
+It probably is also advised that when a feature is finished the to-do items we added along the way - i.e. error handling, edge cases - be implemented before tasks are removed from the list.
+
+> I'm not sure how to write the story of the whole addition, so we'll start with a simpler example: $5 + $5 = $10. (p. 55)
+
+Reduced a problem to a simpler one, instead of testing for addition _and_ multiple currencies do addition first and when that's in place, make it support multiple currencies. The first step carves out the infrastructure while the second (and subsequent) step adds the detail.
+
+> Where the design isn't obvious, I will still fake the implementation and refactor. (p. 55)
+
+While use 'obvious implementation' when the code infrastructure is there to support your test and implementation, switch to 'fake it' or even to 'triangulation' when you need to design.
+
+A technique to flesh out new infrastructure is presented to write the test in reverse order, starting form the assert. This makes it easier to figure out what collaborators you'll need to get to your result.
+
+Also, simply rewrote the test with the new 'metaphores' (classes) we previously wrote for the simpler case to now include currencies.
