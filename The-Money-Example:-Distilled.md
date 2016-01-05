@@ -1,7 +1,7 @@
-### Test writing Strategies
+#### Test writing Strategies
 
 sample text
 
-### Refactoring Strategies
+#### Refactoring Strategies
 
 sample text
