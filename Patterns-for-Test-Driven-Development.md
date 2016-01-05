@@ -8,6 +8,6 @@ Use a visible instance variable. Encapsulate it as the new functionality built o
 
 Implement all the concretes, then reconcile the differences and move general code to common place.
 
-#### From simple to more complex
+#### From simple to complex
 
 Implement new functionality in its simples form first, then add more and more complexity in small increments e.g. addition of Dollar to Dollar, then addition of Dollar to Dollar with currency conversion from USD to USD, finally addition with currency conversion between different currencies.
