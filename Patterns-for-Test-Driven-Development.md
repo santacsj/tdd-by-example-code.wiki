@@ -4,13 +4,13 @@
 
 Use a visible instance variable. Encapsulate it as the new functionality built on top of it make it possible. Or provide an accessor to make it part of the public API.
 
-Downcast a reference to concrete class to state that it should be of a certain type. Remove cast once new functionality built on top of it make it possible.
+Downcast a type to state that the value should be of a certain subtype. Remove cast once new functionality built on top of it make it possible.
 
 #### From concrete to general
 
 Implement all the concretes, then reconcile the differences and move general code to common place.
 
-Downcast a reference to concretes and express functionality for every concrete separately. Generalise functionality to polymorphism.
+Downcast a reference to concretes and express functionality for every concrete separately. Express functionality with polymorphism.
 
 #### From simple to complex
 
