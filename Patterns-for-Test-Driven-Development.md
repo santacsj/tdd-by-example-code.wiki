@@ -10,7 +10,7 @@ Downcast a type to state that the value should be of a certain subtype. Remove c
 
 Implement all the concretes, then reconcile the differences and move general code to common place.
 
-Downcast a reference to concretes and express functionality for every concrete separately. Express functionality with polymorphism.
+Downcast a reference to concretes. Express functionality for every concrete separately, then express functionality with polymorphism.
 
 #### From simple to complex
 
