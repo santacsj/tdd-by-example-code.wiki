@@ -17,3 +17,13 @@ Replace a reference of a subtype with its super type, then fix the compile error
 #### From simple to complex
 
 Implement new functionality in its simples form, then add more and more complexity in small increments e.g. addition of Dollar to Dollar, then addition of Dollar to Dollar with currency conversion from USD to USD, finally addition with currency conversion between different currencies.
+
+## Green Bar Patterns
+
+#### To work backward
+
+todo
+
+#### To work forward
+
+todo 
