@@ -12,6 +12,8 @@ Implement all the subtypes. Prepare holder for general code, reconcile the diffe
 
 Downcast a value to it subtypes. Express functionality for every subtype separately, reconcile the differences, then express functionality with polymorphism.
 
+Replace a reference of a subtype with its super type, then fix the compile errors.
+
 #### From simple to complex
 
 Implement new functionality in its simples form, then add more and more complexity in small increments e.g. addition of Dollar to Dollar, then addition of Dollar to Dollar with currency conversion from USD to USD, finally addition with currency conversion between different currencies.
