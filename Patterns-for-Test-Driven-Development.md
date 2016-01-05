@@ -8,7 +8,7 @@ Downcast a type to state that the value should be of a certain subtype. Remove c
 
 #### From concrete to general
 
-Implement all the concretes, then reconcile the differences and move general code to common place.
+Implement all the concretes. Reconcile the differences, then move general code to common place.
 
 Downcast a reference to concretes. Express functionality for every concrete separately, then express functionality with polymorphism.
 
