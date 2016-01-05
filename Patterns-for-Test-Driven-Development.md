@@ -8,9 +8,9 @@ Downcast a type to state that the value should be of a certain subtype. Remove c
 
 #### From concrete to general
 
-Implement all the concretes. Reconcile the differences, then move general code to common place.
+Implement all the subtypes. Prepare holder for general code, reconcile the differences, then move general code to holder.
 
-Downcast a reference to concretes. Express functionality for every concrete separately, then express functionality with polymorphism.
+Downcast a value to it subtypes. Express functionality for every subtype separately, reconcile the differences, then express functionality with polymorphism.
 
 #### From simple to complex
 
