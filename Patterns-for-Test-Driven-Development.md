@@ -50,6 +50,6 @@ when factoring out new code
 
 #### To back out
 
-Revert the change that caused the red bar before using another one of the *Red Bar Patterns*.
+Revert the change that caused the red bar. Do not use a *Red Bar Pattern* while the bar is red.
 
 ...
