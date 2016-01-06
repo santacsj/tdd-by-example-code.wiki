@@ -20,7 +20,7 @@ Implement new functionality in its simples form, then add more and more complexi
 
 ## Red Bar Patterns
 
-#### Experimentation Test
+#### Experimentation
 
 use code to experiment
 
