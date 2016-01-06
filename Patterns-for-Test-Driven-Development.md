@@ -50,6 +50,6 @@ when factoring out new code
 
 #### To back out
 
-todo
+Revert the change that caused the red bar before using another one of the 'Red Bar Patterns'.
 
 ...
