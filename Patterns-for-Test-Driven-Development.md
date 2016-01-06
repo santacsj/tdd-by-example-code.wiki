@@ -26,7 +26,7 @@ Make a change, run the tests, see if the idea works out.
 
 #### Edge case Test
 
-Discovered an edge care related to the current test. Instead of 'To back out' write a test for the edge case, then use a 'Green Bar Pattern' to get all tests to green.
+Discovered an edge case related to the current test. Instead of 'To back out', write a test for the edge case, then use a 'Green Bar Pattern' to get all tests to green.
 
 ## Green Bar Patterns
 
