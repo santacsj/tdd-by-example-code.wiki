@@ -34,11 +34,11 @@ when in red, write a test that covers an edge case
 
 #### To work backward
 
-todo
+Replace constants with variables, see *Fake it*.
 
 #### To work forward
 
-todo
+To have a fake implementation, a green bar and to start another TDD cycle to introduce new functionality that is needed to remove the fake.
 
 #### No test
 
@@ -46,7 +46,7 @@ Do not write test for debug code. It is not part of the functionality and you ar
 
 Do not write test when the bar is red. Use *To back out* or one of the *Green Bar Patterns* first.
 
-when factoring out new code
+Do not write tests for classes created during refactoring. These will be exercised by the test you are refactoring after. Do write tests however the first time such class needs to provide complex behaviour.
 
 #### To back out
 
