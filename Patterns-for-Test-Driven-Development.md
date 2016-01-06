@@ -48,4 +48,4 @@ Do not write test for debug code. It is not part of the functionality and you ar
 
 Do not write tests when the bar is red. Use *To back out* or one of the *Green Bar Patterns* first.
 
-Do not write tests for classes created during refactoring. These will be exercised by the test you are refactoring after. Do write tests however the first time such class needs to provide complex behaviour, see *To work forward*.
+Do not write tests for classes created during refactoring. These will be exercised by the test you are refactoring for. Do write tests however the first time such class needs to provide complex behaviour, see *To work forward*.
