@@ -26,9 +26,7 @@ Make a change, run the tests, see if the idea works out.
 
 #### Edge case Test
 
-when in red, write a test that covers an edge case
-
-...
+Discovered an edge care related to the current test. Instead of 'To back out' write a test for the edge case, then use a 'Green Bar Pattern' to get all tests to green.
 
 ## Green Bar Patterns
 
@@ -51,5 +49,3 @@ Do not write tests for classes created during refactoring. These will be exercis
 #### To back out
 
 Revert the change that caused the red bar. Do not use another *Red Bar Pattern* while the bar is red.
-
-...
