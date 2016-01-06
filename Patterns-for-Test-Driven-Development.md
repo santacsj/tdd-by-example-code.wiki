@@ -42,7 +42,11 @@ todo
 
 #### No test
 
-debug, when factoring out new code, red bar
+Do not write test for debug code. It is not part of the functionality and you are about to see if it works very soon.
+
+Do not write test when the bar is red. Use 'To back out' or one of the 'Green Bar Patterns' first.
+
+when factoring out new code
 
 #### To back out
 
