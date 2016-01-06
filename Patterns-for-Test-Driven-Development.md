@@ -18,6 +18,18 @@ Replace a reference of a subtype with its super type, then fix the compile error
 
 Implement new functionality in its simples form, then add more and more complexity in small increments e.g. addition of Dollar to Dollar, then addition of Dollar to Dollar with currency conversion from USD to USD, finally addition with currency conversion between different currencies.
 
+## Red Bar Patterns
+
+#### Experimentation Test
+
+use code to experiment
+
+#### Edge Case Test
+
+when in red, write a test that covers an edge case
+
+...
+
 ## Green Bar Patterns
 
 #### To work backward
@@ -25,6 +37,14 @@ Implement new functionality in its simples form, then add more and more complexi
 todo
 
 #### To work forward
+
+todo
+
+#### No test
+
+debug, when factoring out new code, red bar
+
+#### To back out
 
 todo
 
