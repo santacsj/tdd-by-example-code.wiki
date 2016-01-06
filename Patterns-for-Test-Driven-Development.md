@@ -24,7 +24,7 @@ Implement new functionality in its simples form, then add more and more complexi
 
 Make a change, run the tests, see if the idea works out.
 
-#### Edge Case Test
+#### Edge case Test
 
 when in red, write a test that covers an edge case
 
