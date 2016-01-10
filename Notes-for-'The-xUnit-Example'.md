@@ -6,7 +6,7 @@ The *Log String* testing pattern can be a *Start out* pattern as well.
 
 > Lots of refactoring has this feel -- separating two parts so you can work on them separately. If they go back together when you are finished, fine; if not, you can leave them separate. [..] but first we have to differentiate the parts of our one example (p. 93)
 
-The idea of mitosis - duplication of a cell - is mentioned here. A code with all its detail is written first, then duplicated and changed in parts to do something else. The code that is left intact is to be generalised.
+The idea of mitosis - duplication of a cell - is mentioned here. A code with all its detail is written first, then duplicated and changed in parts to do something else. The code that is left intact is to be generalised. Or code that is written with all its details can be easier to generalise, by taking out parts of it to a superclass.
 
 > [..] take code that works in one instance and generalise it to work in many by replacing constants with variables. Here the constant was hardwired code, not a data value, but the principle is the same. TDD makes this work well by giving you running concrete examples from which to generalise [..] (p. 93)
 
@@ -19,6 +19,5 @@ Good to remember.
 > It is not necessary to work in such tiny steps as these. Once you've mastered TDD, you will be able to work in much bigger leaps of functionality between test cases. However, to master TDD you need to be able to work in such tiny steps when they are called for. (p. 95)
 
 This includes being able to write small to-dos with increasing complexity, being able to select the next one based on this complexity or being able to add new ones when the gap between two is too wide to be covered in one step.
-
 
 
