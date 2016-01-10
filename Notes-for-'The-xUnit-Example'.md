@@ -10,7 +10,7 @@ The idea of mitosis - duplication of a cell - is mentioned here. A code with all
 
 > [..] take code that works in one instance and generalise it to work in many by replacing constants with variables. Here the constant was hardwired code, not a data value, but the principle is the same. TDD makes this work well by giving you running concrete examples from which to generalise [..] (p. 93)
 
-Another form of the above idea is to write a concrete code first, then replace parts of it with more general abstractions (see *Template Method).
+Another form of the above idea is to write a concrete code first, then replace parts of it with more general abstractions (see *Template Method*).
 
 > Finally, the `run()` method uses attributes from the superclass only, so it probably belongs in the superclass. (I'm always looking to put the operations near the data.) (p. 94)
 
