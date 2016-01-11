@@ -20,4 +20,8 @@ Good to remember.
 
 This includes being able to write small to-dos with increasing complexity, being able to select the next one based on this complexity or being able to add new ones when the gap between two is too wide to be covered in one step.
 
+### Chapter 19
 
+> This is a common pattern -- one test can be simple if and only if another test is in place and running correctly (p. 99)
+
+The mitosis simili applies to test code as well. When you have a separate test checking something, you can remove that same check from all other tests.
