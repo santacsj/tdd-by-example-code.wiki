@@ -22,6 +22,10 @@ This includes being able to write small to-dos with increasing complexity, being
 
 ### Chapter 19
 
+> We can immediately use our new facility to shorten our tests. (p. 99)
+
+Use newly written functionality to rewrite all tests. Same idea with *The Money Example*.
+
 > This is a common pattern -- one test can be simple if and only if another test is in place and running correctly (p. 99)
 
 The mitosis simili applies to test code as well. When you have a separate test checking something, you can remove that same check from all other tests.
