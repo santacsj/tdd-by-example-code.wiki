@@ -25,3 +25,13 @@ This includes being able to write small to-dos with increasing complexity, being
 > This is a common pattern -- one test can be simple if and only if another test is in place and running correctly (p. 99)
 
 The mitosis simili applies to test code as well. When you have a separate test checking something, you can remove that same check from all other tests.
+
+### Chapter 20
+
+> All of those flags are starting to bug me, and they are missing an important aspect of the methods [..] I'm going to change the testing strategy [..] (p. 101)
+
+... and *refactored* the existing tests to the new strategy. Here an in-between to-do's been introduced to cover the missing aspect before the next functionality added.
+
+> This breaks `testSetUp` [..] We change the expected value: [..] Now this test is doing the work of both tests, so we can delete [..] Doing a refactoring based on a couple of early uses, then having to undo it soon after is fairly common. (p. 102)
+
+Refactored is emphasised (in previous note) because it really is about doing safe, small refactoring steps and removing duplication.
