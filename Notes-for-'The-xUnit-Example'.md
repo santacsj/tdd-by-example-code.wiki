@@ -39,3 +39,13 @@ The mitosis simili applies to test code as well. When you have a separate test c
 > This breaks `testSetUp` [..] We change the expected value: [..] Now this test is doing the work of both tests, so we can delete [..] Doing a refactoring based on a couple of early uses, then having to undo it soon after is fairly common. (p. 102)
 
 Refactored is emphasised (in previous note) because it really is about doing safe, small refactoring steps and removing duplication.
+
+### Chapter 21
+
+> In general, the order of implementing the tests is important. When I pick the next test to implement, I find a test that will teach me something and which I have confidence I can make work. If I get that test working but get stuck on the next one, then I consider backing up two steps. (p. 105)
+
+Choose the tests in the order that they help the implementation of the next one. Here, implement functionality first to report test run statistics, which makes testing for test failure handling possible.
+
+> We could turn the constant string "0" for the number of failed tests into a variable in the same way as we realised `runCount`, but the tests don't demand it. So instead we write another test (p. 107)
+
+Nice way how to figure out we have a missing test.
