@@ -49,3 +49,9 @@ Choose the tests in the order that they help the implementation of the next one.
 > We could turn the constant string "0" for the number of failed tests into a variable in the same way as we realised `runCount`, but the tests don't demand it. So instead we write another test (p. 107)
 
 Nice way how to figure out we have a missing test.
+
+### Chapter 22
+
+> We'll write a smaller grained test to ensure that if we note a failed test, we print out the right results [..] If we can get the summary to print correctly when these messages are sent in this order, then our programming problem is reduced to how to get these messages sent. (p. 109)
+
+Having a failing test commented out, work forward to implement the collaborator. Call the methods of the collaborator directly to test if it produces the expected behaviour. Then call the collaborator from the code called by the failing test to test if the methods are actually called when needed. Check the collaborator's state to see that happened. *Note: another approach would have been to use mocks*
