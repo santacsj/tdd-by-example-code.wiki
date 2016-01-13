@@ -66,7 +66,7 @@ Good to remember.
 
 See ch. 21 p. 105, reference to test selection/order, that I need to learn something with every test which I can use to implement the next thing, back out otherwise.
 
-> Implementing the `add()` method [..] (p. 114)
+> Implementing the `add()` method .. (p. 114)
 
 Fastest mode: made test compile and obvious implementation in one single step.
 
