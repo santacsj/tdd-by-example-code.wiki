@@ -55,3 +55,21 @@ Nice way how to figure out we have a missing test.
 > We'll write a smaller grained test to ensure that if we note a failed test, we print out the right results [..] If we can get the summary to print correctly when these messages are sent in this order, then our programming problem is reduced to how to get these messages sent. (p. 109)
 
 Having a failing test commented out, work forward to implement the collaborator. Call the methods of the collaborator directly to test if it produces the expected behaviour. Then call the collaborator from the code called by the failing test to test if the methods are actually called when needed. Check the collaborator's state to see that happened. *Note: another approach would have been to use mocks*, *Note 2: It can be thought of as adding another to-do item and implementing it right away.*
+
+### Chapter 23
+
+> Duplication is always a bad thing, unless you look at it as motivation to find the missing design element. (p. 113)
+
+Good to remember.
+
+> Working hard to make tests run in isolation doesn't do us much good if we only ever run one at a time. (p. 113)
+
+See ch. 21 p. 105, reference to test selection/order, that I need to learn something with every test which I can use to implement the next thing, back out otherwise.
+
+> Implementing the `add()` method [..] (p. 114)
+
+Fastest mode: made test compile and obvious implementation in one single step.
+
+> Wrote part of the implementation, but without making the test work. (p. 117)
+
+Fastest mode: Changed one test, changed all implementation under red bar, then fixed the failing tests by rewriting them using the new functionality.
