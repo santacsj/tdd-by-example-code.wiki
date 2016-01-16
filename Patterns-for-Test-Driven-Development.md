@@ -36,7 +36,7 @@ Discovered an edge case related to the current test. Instead of 'To back out', w
 
 #### To work backward
 
-Replace constants with variables, see *Fake it*.
+Replace constants with variables, see *Fake it*. Replace direct call to code/method with dynamic call/polymorphism.
 
 #### To work forward
 
