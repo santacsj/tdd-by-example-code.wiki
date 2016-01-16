@@ -16,6 +16,8 @@ Downcast a value to it subtypes. Express functionality for every subtype separat
 
 Replace a reference of a subtype with its super type, then fix the compile errors.
 
+Write the code with steps broken up to very small pieces. Move all piece to another class, which you would like to generalise.
+
 #### From simple to complex
 
 Implement new functionality in its simples form, then add more and more complexity in small increments e.g. addition of Dollar to Dollar, then addition of Dollar to Dollar with currency conversion from USD to USD, finally addition with currency conversion between different currencies.
