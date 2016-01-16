@@ -6,6 +6,8 @@ Use a visible instance variable. Encapsulate it as the new functionality built o
 
 Downcast a type to state that the value should be of a certain subtype. Remove cast once new functionality built on top of it make it possible.
 
+Use the *Log String* testing pattern. Print out value of internal state, or sequence of execution. Assert for the value(s) alone, or the sequence as well.
+
 #### From concrete to general
 
 Implement all the subtypes. Prepare holder for general code, reconcile the differences, then move general code to holder.
