@@ -22,7 +22,7 @@ Write the code with steps broken up to very small pieces. Move all piece to anot
 
 Implement new functionality in its simples form, then add more and more complexity in small increments e.g. addition of Dollar to Dollar, then addition of Dollar to Dollar with currency conversion from USD to USD, finally addition with currency conversion between different currencies.
 
-#### Reduce duplication by reduce over coverage
+#### Reduce duplication by reducing over coverage
 
 One test can be simple if and only if another test is in place and running correctly. When you have a separate test checking something, you can remove that same check from all other tests.
 
